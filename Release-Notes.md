@@ -32,3 +32,5 @@
 * [DIG-265] - Image similarity search button not in list/gallery view
 * [DIG-267] - Preserve which result was previously opened in gallery view
 * [DIG-292] - Add ability to collapse ad in gallery view
+
+
