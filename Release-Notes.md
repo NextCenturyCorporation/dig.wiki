@@ -1,59 +1,58 @@
 ### Version 1.0.6 (June 24, 2015)
 
-Release Notes - DIG - Version 1.0.6
+#### Story
+* [DIG-339] - Schedule Saved Queries--Execution and Notification
 
-** Sub-task
-    * [DIG-394] - Create module to view a user's folders
-    * [DIG-395] - create folder view
-    * [DIG-396] - add html and logic to add items to folder
-    * [DIG-440] - Execute a saved query offline
-    * [DIG-441] - create notifications
-    * [DIG-442] - create a saved query execution daemon
-    * [DIG-443] - modify user interface with notifications
-    * [DIG-500] - modify saved queries to save ElasticUI data
-    * [DIG-501] - change database schema for saved queries
-    * [DIG-503] - add logging to application which executes SSQs
-    * [DIG-512] - add hourly option for SSQ/notifications
-    * [DIG-528] - create REST endpoints for user->query->notification management
-    * [DIG-545] - Rearrange search layout
-    * [DIG-547] - Re-add notification frequency dropdown
-    * [DIG-603] - Install and configure ApacheDS server
+#### Sub-task
+* [DIG-394] - Create module to view a user's folders
+* [DIG-395] - create folder view
+* [DIG-396] - add html and logic to add items to folder
+* [DIG-440] - Execute a saved query offline
+* [DIG-441] - create notifications
+* [DIG-442] - create a saved query execution daemon
+* [DIG-443] - modify user interface with notifications
+* [DIG-500] - modify saved queries to save ElasticUI data
+* [DIG-501] - change database schema for saved queries
+* [DIG-503] - add logging to application which executes SSQs
+* [DIG-512] - add hourly option for SSQ/notifications
+* [DIG-528] - create REST endpoints for user->query->notification management
+* [DIG-545] - Rearrange search layout
+* [DIG-547] - Re-add notification frequency dropdown
+* [DIG-603] - Install and configure ApacheDS server
+
+#### Task
+* [DIG-26] - Design style tile
+* [DIG-29] - Create User Personas
+* [DIG-31] - Conduct User Inteviews & Task Analysis
+* [DIG-157] - deploy the app to a web hosting service.
+* [DIG-570] - restructure dig source code
+* [DIG-571] - migrate saved queries from mongodb to mysql
+* [DIG-572] - update npm modules
+* [DIG-573] - create docker image and schema configuration for mysql
+
+#### Improvement
+* [DIG-252] - Show image filter in breadbox
+* [DIG-431] - Save Blur Images flag in user profile
+* [DIG-432] - Put commas in results count
+* [DIG-502] - refresh user notification count
+* [DIG-552] - Add element to emphasize new notification records
+* [DIG-581] - Add username-route logging to server-side
+
+#### Bug
+* [DIG-458] - Details and gallery views broken after running saved query
+* [DIG-499] - Add username check to query update and delete routes
+* [DIG-548] - Navbar refreshes when state changes
+* [DIG-551] - rename date fields in UI
+* [DIG-553] - Sometimes all records in a notification are emphasized
+* [DIG-554] - Cannot update a saved query
+* [DIG-555] - new notification records were not emphasized
+* [DIG-556] - digapp crashed at sunday midnight
+* [DIG-569] - update styling of notifications
+* [DIG-574] - create docker image for notifyapp
 
 
-** Bug
-    * [DIG-252] - Show image filter in breadbox
-    * [DIG-458] - Details and gallery views broken after running saved query
-    * [DIG-499] - Add username check to query update and delete routes
-    * [DIG-548] - Navbar refreshes when state changes
-    * [DIG-551] - rename date fields in UI
-    * [DIG-553] - Sometimes all records in a notification are emphasized
-    * [DIG-554] - Cannot update a saved query
-    * [DIG-555] - new notification records were not emphasized
-    * [DIG-556] - digapp crashed at sunday midnight
-    * [DIG-569] - update styling of notifications
-    * [DIG-574] - create docker image for notifyapp
 
 
-** Improvement
-    * [DIG-431] - Save Blur Images flag in user profile
-    * [DIG-432] - Put commas in results count
-    * [DIG-502] - refresh user notification count
-    * [DIG-552] - Add element to emphasize new notification records
-    * [DIG-581] - Add username-route logging to server-side
-
-
-** Story
-    * [DIG-339] - Schedule Saved Queries--Execution and Notification
-
-** Task
-    * [DIG-26] - Design style tile
-    * [DIG-29] - Create User Personas
-    * [DIG-31] - Conduct User Inteviews & Task Analysis
-    * [DIG-157] - deploy the app to a web hosting service.
-    * [DIG-570] - restructure dig source code
-    * [DIG-571] - migrate saved queries from mongodb to mysql
-    * [DIG-572] - update npm modules
-    * [DIG-573] - create docker image and schema configuration for mysql
 
 
 ### Version 1.0.0 (April 24, 2015)
