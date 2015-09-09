@@ -31,7 +31,7 @@
 * [DIG-264] - move application filter configuration json to separate file
 * [DIG-433] - Launch DIG with query
 * [DIG-627] - Define facet for author names
-* [DIG-656] - modify configuration for patents demo* 
+* [DIG-656] - modify configuration for patents demo 
 
 ### Version 1.0.6 (June 24, 2015)
 
