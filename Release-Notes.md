@@ -1,3 +1,38 @@
+### Version folders-1.0.7 (September 8, 2015)
+#### Story
+* [DIG-128] - Allow user to save results into folders
+* [DIG-634] - Home and Saved Queries navigation links need link indicator transition
+
+#### Sub-task
+* DIG-543] - Create folders endpoint
+* DIG-621] - create module for making elasticsearch queries from angular
+
+#### Bug
+* [DIG-608] - notifyapp config should not hard-code protocol
+* [DIG-614] - details view images overlap on Firefox browser
+* [DIG-617] - fix express.js endpoint deprecated function calls
+* [DIG-625] - Removing the Breadcrumb for a Related Image Search Does Not Remove Its Icon under Filters
+* [DIG-626] - Search in autonomy app seems random
+* [DIG-628] - autonomy data missing: authors with no papers
+* [DIG-630] - notify broken on digapp
+* [DIG-654] - details view of digapp shows blank folders view
+* [DIG-655] - folder detailed view has no data
+* [DIG-657] - server routes broken in folders branch
+* [DIG-658] - new results from notification not emphasized in folders branch
+
+#### Task
+* [DIG-129] - Implement integer range widget
+* [DIG-224] - License and copyright info
+* [DIG-582] - updates to dig build, release, and deployment scripts
+* [DIG-629] - enable and deploy multiple apps single EC2 vm
+* [DIG-636] - DIG code cleanup
+
+#### Improvement
+* [DIG-264] - move application filter configuration json to separate file
+* [DIG-433] - Launch DIG with query
+* [DIG-627] - Define facet for author names
+* [DIG-656] - modify configuration for patents demo* 
+
 ### Version 1.0.6 (June 24, 2015)
 
 #### Story
